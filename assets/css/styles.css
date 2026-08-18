@@ -166,6 +166,14 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--header-h) + var(--space-4));
     -webkit-text-size-adjust: 100%;
+
+    /* Quando fechado, o painel do menu móvel fica fora do ecrã à direita
+       (`translateX(105%)`), o que alargava o documento em 336 px e criava scroll
+       horizontal em todas as páginas. Tem de ser aqui e não no `body`: o painel é
+       `position: fixed` e conta para o bloco contentor inicial, não para o body.
+       `clip` em vez de `hidden` porque não cria um contentor de deslocamento — o
+       `position: sticky` do cabeçalho continua a funcionar. */
+    overflow-x: clip;
 }
 
 body {
@@ -601,27 +609,33 @@ abbr[title] {
     transform: scale(0.94);
 }
 
-/* O ícone do tema alterna consoante o modo activo */
+/* O ícone do alternador mostra o tema para onde se vai, não o actual:
+   em tema claro vê-se a lua (carregar = escurecer) e em tema escuro vê-se o sol. */
+.theme-toggle .bi-sun-fill {
+    display: none;
+}
+
 .theme-toggle .bi-moon-stars-fill {
-    display: none;
-}
-
-:root[data-theme="dark"] .theme-toggle .bi-sun-fill,
-:root:not([data-theme="light"]) .theme-toggle .bi-sun-fill {
-    display: none;
-}
-
-:root[data-theme="dark"] .theme-toggle .bi-moon-stars-fill,
-:root:not([data-theme="light"]) .theme-toggle .bi-moon-stars-fill {
     display: block;
 }
 
+/* Escolha explícita do utilizador — vence sempre. */
+:root[data-theme="dark"] .theme-toggle .bi-sun-fill {
+    display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .bi-moon-stars-fill {
+    display: none;
+}
+
+/* Sem escolha guardada, segue a preferência do sistema operativo. */
 @media (prefers-color-scheme: dark) {
-    :root:not([data-theme]) .theme-toggle .bi-sun-fill {
-        display: none;
-    }
-    :root:not([data-theme]) .theme-toggle .bi-moon-stars-fill {
+    :root:not([data-theme="light"]) .theme-toggle .bi-sun-fill {
         display: block;
+    }
+
+    :root:not([data-theme="light"]) .theme-toggle .bi-moon-stars-fill {
+        display: none;
     }
 }
 
@@ -1005,19 +1019,21 @@ tbody tr:hover {
     background: var(--surface-2);
 }
 
+/* Seta desenhada em CSS — não depende da versão da biblioteca de ícones. */
 .accordion__trigger::after {
-    content: "\F282"; /* chevron-down, Bootstrap Icons */
-    font-family: "bootstrap-icons";
+    content: "";
     margin-left: auto;
-    font-size: 0.9rem;
-    font-weight: 400;
-    color: var(--brand-500);
-    transition: transform 0.25s var(--ease);
     flex-shrink: 0;
+    width: 9px;
+    height: 9px;
+    border-right: 2.5px solid var(--brand-500);
+    border-bottom: 2.5px solid var(--brand-500);
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.25s var(--ease);
 }
 
 .accordion__item[open] .accordion__trigger::after {
-    transform: rotate(180deg);
+    transform: translateY(2px) rotate(225deg);
 }
 
 .accordion__panel {
@@ -1442,7 +1458,7 @@ legend {
 .muscle-group__head {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     gap: var(--space-3);
     padding-bottom: var(--space-3);
     margin-bottom: var(--space-4);
@@ -1451,6 +1467,15 @@ legend {
 
 .muscle-group__head h3 {
     margin: 0;
+}
+
+.muscle-group__thumb {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    border: 1px solid var(--border);
 }
 
 .muscle-group__count {
@@ -1791,8 +1816,7 @@ legend {
 }
 
 .check-list li::before {
-    content: "\F26E"; /* check-lg */
-    font-family: "bootstrap-icons";
+    content: "\2713"; /* ✓ */
     position: absolute;
     left: 0;
     top: 0.05em;
@@ -1811,8 +1835,7 @@ legend {
 }
 
 .cross-list li::before {
-    content: "\F62A"; /* x-lg */
-    font-family: "bootstrap-icons";
+    content: "\2715"; /* ✕ */
     position: absolute;
     left: 0;
     top: 0.05em;
@@ -1978,6 +2001,11 @@ legend {
     align-items: start;
 }
 
+/* Impede que conteúdo largo (tabelas, blocos de código) alargue a coluna. */
+.with-toc > * {
+    min-width: 0;
+}
+
 /* ==========================================================================
    07. RODAPÉ
    ========================================================================== */
@@ -2123,7 +2151,10 @@ legend {
 
 @media (max-width: 1080px) {
     .with-toc {
-        grid-template-columns: 1fr;
+        /* `minmax(0, 1fr)` e não `1fr`: por omissão os itens de grelha têm
+           `min-width: auto` e recusam-se a encolher abaixo do seu conteúdo, o que
+           fazia a coluna crescer para 587 px dentro de um contentor de 350 px. */
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .toc {
