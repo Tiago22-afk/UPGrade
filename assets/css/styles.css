@@ -173,6 +173,7 @@ html {
        `position: fixed` e conta para o bloco contentor inicial, não para o body.
        `clip` em vez de `hidden` porque não cria um contentor de deslocamento — o
        `position: sticky` do cabeçalho continua a funcionar. */
+    overflow-x: hidden; /* alternativa para Safari < 16 e Firefox < 81 */
     overflow-x: clip;
 }
 
@@ -426,6 +427,13 @@ abbr[title] {
     position: absolute;
     inset: auto -10% -60% 55%;
     height: 200%;
+    /* Alternativa primeiro: navegadores sem color-mix() ficam com esta. */
+    background: radial-gradient(closest-side, rgba(255, 77, 45, 0.16), transparent);
+    background: radial-gradient(
+        closest-side,
+        rgba(255, 77, 45, 0.16),
+        transparent
+    );
     background: radial-gradient(
         closest-side,
         color-mix(in srgb, var(--brand-500) 16%, transparent),
@@ -485,6 +493,7 @@ abbr[title] {
     position: sticky;
     top: 0;
     z-index: 1000;
+    background: var(--surface); /* alternativa opaca sem color-mix() */
     background: color-mix(in srgb, var(--surface) 88%, transparent);
     backdrop-filter: saturate(180%) blur(14px);
     -webkit-backdrop-filter: saturate(180%) blur(14px);
@@ -575,6 +584,7 @@ abbr[title] {
 
 .nav-list a[aria-current="page"] {
     color: var(--brand-500);
+    background: rgba(255, 77, 45, 0.12);
     background: color-mix(in srgb, var(--brand-500) 12%, transparent);
 }
 
@@ -679,12 +689,14 @@ abbr[title] {
 .btn--primary {
     background: var(--brand-500);
     color: var(--text-on-brand);
+    box-shadow: 0 4px 14px rgba(255, 77, 45, 0.35);
     box-shadow: 0 4px 14px color-mix(in srgb, var(--brand-500) 35%, transparent);
 }
 
 .btn--primary:hover {
     background: var(--brand-600);
     color: var(--text-on-brand);
+    box-shadow: 0 8px 22px rgba(255, 77, 45, 0.45);
     box-shadow: 0 8px 22px color-mix(in srgb, var(--brand-500) 45%, transparent);
 }
 
@@ -762,6 +774,7 @@ abbr[title] {
 .card--link:focus-within {
     transform: translateY(-4px);
     box-shadow: var(--shadow-lg);
+    border-color: rgba(255, 77, 45, 0.45);
     border-color: color-mix(in srgb, var(--brand-500) 45%, var(--border));
 }
 
@@ -830,6 +843,7 @@ abbr[title] {
     width: 48px;
     height: 48px;
     border-radius: var(--radius-sm);
+    background: rgba(255, 77, 45, 0.14);
     background: color-mix(in srgb, var(--brand-500) 14%, transparent);
     color: var(--brand-500);
     font-size: 1.4rem;
@@ -872,6 +886,7 @@ abbr[title] {
 }
 
 .badge--brand {
+    background: rgba(255, 77, 45, 0.15);
     background: color-mix(in srgb, var(--brand-500) 15%, transparent);
     color: var(--brand-500);
 }
@@ -995,6 +1010,7 @@ tbody tr:hover {
 }
 
 .accordion__item[open] {
+    border-color: rgba(255, 77, 45, 0.45);
     border-color: color-mix(in srgb, var(--brand-500) 45%, var(--border));
     box-shadow: var(--shadow);
 }
@@ -1106,6 +1122,7 @@ select:focus,
 textarea:focus {
     outline: none;
     border-color: var(--brand-500);
+    box-shadow: 0 0 0 3px rgba(255, 77, 45, 0.22);
     box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand-500) 22%, transparent);
 }
 
@@ -1392,6 +1409,7 @@ legend {
 
 .exercise:hover {
     transform: translateY(-3px);
+    border-color: rgba(255, 77, 45, 0.5);
     border-color: color-mix(in srgb, var(--brand-500) 50%, var(--border));
     box-shadow: var(--shadow);
 }
@@ -1440,6 +1458,7 @@ legend {
     width: 34px;
     height: 34px;
     border-radius: 50%;
+    background: rgba(255, 77, 45, 0.14);
     background: color-mix(in srgb, var(--brand-500) 14%, transparent);
     color: var(--brand-500);
     font-size: 0.85rem;
@@ -1920,6 +1939,7 @@ legend {
     height: 40px;
     flex-shrink: 0;
     border-radius: var(--radius-sm);
+    background: rgba(255, 77, 45, 0.14);
     background: color-mix(in srgb, var(--brand-500) 14%, transparent);
     color: var(--brand-500);
     font-size: 1.1rem;

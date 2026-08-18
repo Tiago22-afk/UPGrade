@@ -18,6 +18,7 @@ realmente, e as calculadoras que dizem por onde começar.
 - [Estrutura do projeto](#estrutura-do-projeto)
 - [Como executar](#como-executar)
 - [Decisões técnicas](#decisões-técnicas)
+- [Compatibilidade](#compatibilidade)
 - [Acessibilidade](#acessibilidade)
 - [Privacidade](#privacidade)
 - [Fontes dos conteúdos](#fontes-dos-conteúdos)
@@ -124,6 +125,26 @@ Sendo estático, pode ser publicado gratuitamente em GitHub Pages:
 - Contraste verificado nos temas claro e escuro
 - Respeita `prefers-reduced-motion` para quem desativa animações
 - Funciona sem JavaScript nas páginas de conteúdo; onde é indispensável, há aviso `<noscript>`
+
+## Compatibilidade
+
+Funciona nos navegadores actuais — Safari, Chrome, Firefox e Edge — em computador
+e telemóvel. Abrir o `index.html` directamente com duplo clique funciona; um
+servidor local dá o comportamento idêntico ao de um site publicado.
+
+Duas funcionalidades CSS modernas têm alternativa declarada por baixo, para que
+o site continue correcto em versões mais antigas:
+
+| Funcionalidade | Versão mínima | Sem ela |
+|---|---|---|
+| `color-mix()` | Safari 16.2 · Chrome 111 | Usa os `rgba()` equivalentes declarados antes |
+| `overflow-x: clip` | Safari 16 · Firefox 81 | Recorre a `overflow-x: hidden` |
+
+Testado automaticamente em Chromium com 52 verificações (biblioteca de
+exercícios, calculadoras, tema, menu móvel, responsividade e ausência de erros
+de consola). Não foi possível testar em WebKit no ambiente de desenvolvimento —
+a compatibilidade com Safari foi assegurada por revisão das funcionalidades
+usadas, não por execução.
 
 ## Privacidade
 
