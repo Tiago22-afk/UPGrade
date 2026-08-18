@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sobre o projeto | UpGrade</title>
+    <meta name="description" content="O que é o UpGrade, como foi construído, que tecnologias usa e que fontes consultámos. Projeto de Aptidão Profissional da Escola Básica e Secundária de Caminha.">
+    <meta name="theme-color" content="#ff4d2d">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Sobre o projeto | UpGrade">
+    <meta property="og:description" content="Como e porquê construímos este site.">
+    <meta property="og:locale" content="pt_PT">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon_io-3/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon_io-3/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon_io-3/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <script>(function(){try{var t=localStorage.getItem("upgrade:tema");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+    <script src="./assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="logo" href="./index.html">
+            <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor" width="17" height="17" aria-hidden="true"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span>
+            <span>Up<span class="logo__up">Grade</span></span>
+        </a>
+        <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./treinos.html">Treinos</a></li>
+                <li><a href="./nutricao.html">Nutrição</a></li>
+                <li><a href="./suplementos.html">Suplementos</a></li>
+                <li><a href="./calculadoras.html">Calculadoras</a></li>
+                <li><a href="./dicas.html">Dicas</a></li>
+                <li><a href="./estatisticas.html">Estudo</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Mudar para tema escuro">
+                    <svg class="bi-sun-fill" viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>
+                    <svg class="bi-moon-stars-fill" viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/></svg>
+                </button>
+            </div>
+        </nav>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="20" height="20" aria-hidden="true"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg>
+        </button>
+    </div>
+</header>
+
+<main id="conteudo">
+
+    <div class="page-header">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="./index.html">Início</a></li>
+                <li>Sobre</li>
+            </ol>
+            <span class="eyebrow">O projeto</span>
+            <h1>Sobre o UpGrade</h1>
+            <p class="lead">
+                Um trabalho de fim de curso que começou com uma pergunta simples: porque é
+                que é tão difícil encontrar informação de fitness em português que seja
+                clara, honesta e que não esteja a tentar vender-nos alguma coisa?
+            </p>
+        </div>
+    </div>
+
+    <!-- =============================================================== Missão -->
+    <section class="section">
+        <div class="container">
+            <div class="split">
+                <div>
+                    <span class="eyebrow">Porquê</span>
+                    <h2>O problema que quisemos resolver</h2>
+                    <p>
+                        Quem quer começar a treinar depara-se com um muro de informação
+                        contraditória. Metade vem de quem tem produtos para vender; outra
+                        parte é copiada sem verificação; e quase tudo o que é sério está em
+                        inglês e escrito para quem já percebe do assunto.
+                    </p>
+                    <p>
+                        O resultado é que muita gente começa mal, magoa-se, ou desiste
+                        convencida de que "não é para si". Não é falta de vontade — é falta de
+                        informação acessível.
+                    </p>
+                    <p class="mb-0">
+                        O UpGrade tenta ser o oposto: <strong>em português, sem publicidade,
+                        com as fontes identificadas e com a honestidade de dizer quando algo
+                        não tem evidência suficiente</strong> — incluindo os nossos próprios
+                        limites enquanto alunos e não profissionais de saúde.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="card"><div class="card__body">
+                        <h3 class="card__title">Princípios que seguimos</h3>
+                        <ul class="check-list mb-0">
+                            <li>Dizer o que a evidência suporta e o que não suporta</li>
+                            <li>Identificar as fontes em vez de afirmar sem base</li>
+                            <li>Não vender nada nem receber comissões</li>
+                            <li>Assumir os limites: somos alunos, não profissionais de saúde</li>
+                            <li>Escrever para quem está a começar, não para quem já sabe</li>
+                            <li>Manter o site acessível — teclado, leitores de ecrã, telemóvel</li>
+                        </ul>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= Ficha técnica -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Enquadramento</span>
+                <h2>Ficha técnica</h2>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <tbody>
+                        <tr><th scope="row">Designação</th><td>UpGrade — plataforma informativa de fitness e saúde</td></tr>
+                        <tr><th scope="row">Tipo de trabalho</th><td>Prova de Aptidão Profissional (PAP), 12.º ano</td></tr>
+                        <tr><th scope="row">Estabelecimento</th><td>Escola Básica e Secundária de Caminha</td></tr>
+                        <tr><th scope="row">Área</th><td>Informática / Desenvolvimento web</td></tr>
+                        <tr><th scope="row">Natureza</th><td>Projeto escolar sem fins comerciais</td></tr>
+                        <tr><th scope="row">Código-fonte</th><td><a href="https://github.com/Tiago22-afk/UPGrade" target="_blank" rel="noopener noreferrer">github.com/Tiago22-afk/UPGrade</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--
+                NOTA PARA A EQUIPA: acrescentem aqui os vossos nomes e funções.
+                Basta duplicar o bloco <div class="card"> abaixo por cada elemento,
+                trocar as iniciais no person__avatar, o nome e o papel desempenhado.
+                Deixámos deliberadamente por preencher para não inventar nomes.
+            -->
+        </div>
+    </section>
+
+    <!-- ============================================================ Como foi feito -->
+    <section class="section">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Parte técnica</span>
+                <h2>Como o site foi construído</h2>
+                <p class="lead">
+                    Esta secção interessa sobretudo a quem avalia o trabalho do ponto de
+                    vista informático.
+                </p>
+            </div>
+
+            <div class="grid grid--3">
+                <div class="card"><div class="card__body">
+                    <span class="card__icon" aria-hidden="true"><i class="bi bi-filetype-html"></i></span>
+                    <h3 class="card__title">HTML semântico</h3>
+                    <p class="card__text mb-0">
+                        Estrutura com <code>header</code>, <code>nav</code>,
+                        <code>main</code>, <code>section</code>, <code>article</code> e
+                        <code>footer</code>. Hierarquia de títulos correta, atributos
+                        <code>alt</code> descritivos em todas as imagens, marcas ARIA onde
+                        são necessárias e etiquetas associadas a cada campo de formulário.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <span class="card__icon" aria-hidden="true"><i class="bi bi-filetype-css"></i></span>
+                    <h3 class="card__title">CSS com design system</h3>
+                    <p class="card__text mb-0">
+                        Um único ficheiro organizado em camadas, com variáveis CSS
+                        (<code>custom properties</code>) para cores, tipografia e
+                        espaçamento. Tema claro e escuro, tipografia fluida com
+                        <code>clamp()</code>, layout em <code>grid</code> e
+                        <code>flexbox</code>, e estilos próprios para impressão.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <span class="card__icon" aria-hidden="true"><i class="bi bi-filetype-js"></i></span>
+                    <h3 class="card__title">JavaScript sem bibliotecas</h3>
+                    <p class="card__text mb-0">
+                        Escrito de raiz, sem jQuery nem frameworks. Cada ficheiro tem uma
+                        responsabilidade: comportamento partilhado, calculadoras, dados dos
+                        exercícios e motor de filtragem. Usa
+                        <code>IntersectionObserver</code>, <code>localStorage</code> e
+                        módulos isolados em <code>IIFE</code>.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <span class="card__icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+                    <h3 class="card__title">Responsivo a sério</h3>
+                    <p class="card__text mb-0">
+                        Pensado primeiro para telemóvel. O menu transforma-se em painel
+                        deslizante, as tabelas ganham deslocamento horizontal próprio e
+                        nenhuma medida fixa obriga a página a rebentar em ecrãs pequenos.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <span class="card__icon" aria-hidden="true"><i class="bi bi-universal-access"></i></span>
+                    <h3 class="card__title">Acessibilidade</h3>
+                    <p class="card__text mb-0">
+                        Navegação completa por teclado, indicador de foco sempre visível,
+                        link para saltar diretamente ao conteúdo, contraste verificado nos
+                        dois temas e respeito pela preferência
+                        <code>prefers-reduced-motion</code> de quem desativa animações.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <span class="card__icon" aria-hidden="true"><i class="bi bi-git"></i></span>
+                    <h3 class="card__title">Controlo de versões</h3>
+                    <p class="card__text mb-0">
+                        Todo o desenvolvimento está registado em Git, com histórico de
+                        alterações e mensagens descritivas. O site é estático, o que
+                        significa que pode ser publicado gratuitamente em GitHub Pages sem
+                        necessitar de servidor.
+                    </p>
+                </div></div>
+            </div>
+
+            <div class="callout mt-6">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-shield-lock-fill"></i></span>
+                <div class="callout__body">
+                    <h4>Privacidade</h4>
+                    <p class="mb-0">
+                        O UpGrade não recolhe dados pessoais, não usa cookies de rastreio e
+                        não tem serviços de análise de tráfego. As calculadoras funcionam
+                        inteiramente no teu navegador — os valores que introduzes nunca saem
+                        do teu dispositivo. A única coisa guardada localmente é a tua
+                        preferência de tema claro ou escuro.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ Fontes -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Bibliografia</span>
+                <h2>Fontes consultadas</h2>
+                <p class="lead">
+                    As recomendações apresentadas ao longo do site apoiam-se em documentos
+                    de organizações de referência, e não em opiniões pessoais.
+                </p>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <caption>Principais fontes usadas na elaboração dos conteúdos.</caption>
+                    <thead>
+                        <tr><th scope="col">Tema</th><th scope="col">Fonte</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Recomendações de actividade física</td>
+                            <td>
+                                <a href="https://www.who.int/publications/i/item/9789240015128" target="_blank" rel="noopener noreferrer">
+                                    Organização Mundial de Saúde — <em>Guidelines on Physical Activity and Sedentary Behaviour</em> (2020)
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Creatina — segurança e dosagem</td>
+                            <td>
+                                <a href="https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0173-z" target="_blank" rel="noopener noreferrer">
+                                    International Society of Sports Nutrition — <em>Position stand: safety and efficacy of creatine supplementation</em>
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Proteína e exercício</td>
+                            <td>
+                                <a href="https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8" target="_blank" rel="noopener noreferrer">
+                                    International Society of Sports Nutrition — <em>Position stand: protein and exercise</em>
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Volume de treino e hipertrofia</td>
+                            <td>
+                                <a href="https://pubmed.ncbi.nlm.nih.gov/27433992/" target="_blank" rel="noopener noreferrer">
+                                    Schoenfeld, Ogborn &amp; Krieger — <em>Dose-response relationship between weekly resistance training volume and increases in muscle mass</em>
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Classificação do IMC</td>
+                            <td>
+                                <a href="https://www.who.int/health-topics/obesity" target="_blank" rel="noopener noreferrer">
+                                    Organização Mundial de Saúde — classificação do índice de massa corporal em adultos
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Fórmula do metabolismo basal</td>
+                            <td>Mifflin, St Jeor <em>et al.</em> — <em>A new predictive equation for resting energy expenditure in healthy individuals</em> (1990)</td>
+                        </tr>
+                        <tr>
+                            <td>Estimativa de 1RM</td>
+                            <td>Epley (1985) e Brzycki (1993) — equações de predição de repetição máxima</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout callout--warn">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-exclamation-triangle-fill"></i></span>
+                <div class="callout__body">
+                    <h4>O aviso que repetimos em todo o lado</h4>
+                    <p class="mb-0">
+                        Somos alunos do ensino secundário, não profissionais de saúde.
+                        Reunimos e organizámos informação de fontes credíveis com o maior
+                        cuidado que conseguimos, mas isto não é aconselhamento médico nem
+                        nutricional. Para decisões que afetem a tua saúde, procura um médico,
+                        um nutricionista ou um fisiologista do exercício.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================== CTA -->
+    <section class="section">
+        <div class="container">
+            <div class="cta-band">
+                <h2>Queres falar connosco?</h2>
+                <p>
+                    Encontraste um erro, tens uma sugestão ou queres saber mais sobre o
+                    projeto? Ficamos com todo o gosto por saber.
+                </p>
+                <div class="btn-row btn-row--center">
+                    <a class="btn btn--accent btn--lg" href="./contactos.html">
+                        <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Contactos e localização
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__main">
+            <div>
+                <a class="logo" href="./index.html">
+                    <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor" width="17" height="17" aria-hidden="true"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span>
+                    <span>Up<span class="logo__up">Grade</span></span>
+                </a>
+                <p>
+                    Projeto de Aptidão Profissional em Informática, desenvolvido na Escola
+                    Básica e Secundária de Caminha. Sem fins comerciais.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/upgradegym1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                    <a href="https://github.com/Tiago22-afk/UPGrade" target="_blank" rel="noopener noreferrer" aria-label="Repositório no GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Conteúdos</h3>
+                <ul>
+                    <li><a href="./treinos.html">Treinos</a></li>
+                    <li><a href="./nutricao.html">Nutrição</a></li>
+                    <li><a href="./suplementos.html">Suplementos</a></li>
+                    <li><a href="./calculadoras.html">Calculadoras</a></li>
+                    <li><a href="./dicas.html">Dicas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>O projeto</h3>
+                <ul>
+                    <li><a href="./sobre.html">Sobre nós</a></li>
+                    <li><a href="./estatisticas.html">O nosso estudo</a></li>
+                    <li><a href="./faqs.html">Perguntas frequentes</a></li>
+                    <li><a href="./contactos.html">Onde estamos</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contactos</h3>
+                <ul>
+                    <li><a href="mailto:secretaria@aecm.edu.pt">secretaria@aecm.edu.pt</a></li>
+                    <li><a href="tel:+351258719250">+351 258 719 250</a></li>
+                    <li><a href="https://www.aecm.edu.pt/" target="_blank" rel="noopener noreferrer">aecm.edu.pt</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__bottom">
+            <p>&copy; <span data-year>2026</span> UpGrade. Projeto escolar sem fins comerciais.</p>
+            <p>Escola Básica e Secundária de Caminha</p>
+        </div>
+    </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/></svg>
+</button>
+
+</body>
+</html>

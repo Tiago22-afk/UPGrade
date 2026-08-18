@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculadoras — IMC, calorias, macros e 1RM | UpGrade</title>
+    <meta name="description" content="Calcula o teu IMC com a classificação da OMS, o gasto calórico diário pela fórmula de Mifflin-St Jeor, a repartição de macronutrientes, a força máxima estimada e as necessidades de água.">
+    <meta name="theme-color" content="#ff4d2d">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Calculadoras — IMC, calorias, macros e 1RM | UpGrade">
+    <meta property="og:description" content="Quatro ferramentas para transformar os teus dados em números úteis.">
+    <meta property="og:locale" content="pt_PT">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon_io-3/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon_io-3/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon_io-3/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <script>(function(){try{var t=localStorage.getItem("upgrade:tema");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/calculadoras.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="logo" href="./index.html">
+            <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor" width="17" height="17" aria-hidden="true"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span>
+            <span>Up<span class="logo__up">Grade</span></span>
+        </a>
+        <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./treinos.html">Treinos</a></li>
+                <li><a href="./nutricao.html">Nutrição</a></li>
+                <li><a href="./suplementos.html">Suplementos</a></li>
+                <li><a href="./calculadoras.html">Calculadoras</a></li>
+                <li><a href="./dicas.html">Dicas</a></li>
+                <li><a href="./estatisticas.html">Estudo</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Mudar para tema escuro">
+                    <svg class="bi-sun-fill" viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>
+                    <svg class="bi-moon-stars-fill" viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/></svg>
+                </button>
+            </div>
+        </nav>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="20" height="20" aria-hidden="true"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg>
+        </button>
+    </div>
+</header>
+
+<main id="conteudo">
+
+    <div class="page-header">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="./index.html">Início</a></li>
+                <li>Calculadoras</li>
+            </ol>
+            <span class="eyebrow">Ferramentas</span>
+            <h1>Calculadoras</h1>
+            <p class="lead">
+                Quatro ferramentas que transformam os teus dados em números com que podes
+                trabalhar. Tudo é calculado no teu navegador — nada é enviado nem guardado
+                em lado nenhum.
+            </p>
+        </div>
+    </div>
+
+    <noscript>
+        <div class="container" style="padding-top:2rem">
+            <div class="callout callout--warn">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-exclamation-triangle-fill"></i></span>
+                <div class="callout__body">
+                    <p class="mb-0">
+                        As calculadoras precisam de JavaScript para funcionar. Ativa-o no teu
+                        navegador para as poderes usar. As fórmulas usadas estão explicadas
+                        junto de cada uma, caso queiras fazer as contas à mão.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </noscript>
+
+    <!-- ================================================================= IMC -->
+    <section class="section" id="imc">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Calculadora 1</span>
+                <h2>Índice de Massa Corporal</h2>
+                <p class="lead">
+                    Relaciona o peso com a altura e dá uma primeira leitura sobre a faixa de
+                    peso em que te encontras. Classificação da Organização Mundial de Saúde.
+                </p>
+            </div>
+
+            <div class="calc">
+                <form class="calc__form" id="form-imc" novalidate>
+                    <div class="field">
+                        <label for="imc-peso">Peso</label>
+                        <input type="number" id="imc-peso" min="20" max="300" step="0.1" placeholder="70" inputmode="decimal" required>
+                        <span class="field__hint">Em quilogramas.</span>
+                    </div>
+
+                    <div class="field">
+                        <label for="imc-altura">Altura</label>
+                        <input type="number" id="imc-altura" min="1" max="250" step="0.01" placeholder="1,75" inputmode="decimal" required>
+                        <span class="field__hint">Em metros (1,75) ou centímetros (175) — aceita as duas formas.</span>
+                    </div>
+
+                    <div class="btn-row">
+                        <button class="btn btn--primary" type="submit">
+                            <i class="bi bi-calculator" aria-hidden="true"></i> Calcular
+                        </button>
+                        <button class="btn btn--ghost" type="reset">Limpar</button>
+                    </div>
+                </form>
+
+                <div class="calc__output" id="out-imc" role="region" aria-live="polite" aria-label="Resultado do IMC">
+                    <p class="calc__placeholder">Preenche os campos e carrega em <strong>Calcular</strong>.</p>
+                </div>
+            </div>
+
+            <div class="callout callout--info">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-info-circle-fill"></i></span>
+                <div class="callout__body">
+                    <h4>Os limites do IMC</h4>
+                    <p class="mb-0">
+                        O IMC divide o peso pelo quadrado da altura e não sabe distinguir
+                        músculo de gordura. Um atleta musculado pode aparecer na categoria de
+                        excesso de peso sem ter gordura a mais, e alguém sedentário pode ter
+                        um IMC normal com pouca massa muscular. É um indicador populacional
+                        útil, não um diagnóstico individual.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================= Calorias e macros -->
+    <section class="section section--alt" id="tdee">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Calculadora 2</span>
+                <h2>Calorias diárias e macronutrientes</h2>
+                <p class="lead">
+                    A ferramenta mais útil desta página. Estima quanta energia gastas por dia
+                    e reparte as calorias por proteína, hidratos e gordura consoante o teu
+                    objetivo.
+                </p>
+            </div>
+
+            <div class="calc">
+                <form class="calc__form" id="form-tdee" novalidate>
+                    <fieldset>
+                        <legend>Sexo biológico</legend>
+                        <div class="radio-row">
+                            <label class="radio-card">
+                                <input type="radio" name="tdee-sexo" value="m" checked>
+                                <span>Masculino</span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="tdee-sexo" value="f">
+                                <span>Feminino</span>
+                            </label>
+                        </div>
+                        <span class="field__hint">
+                            A fórmula usa constantes diferentes por causa da diferença média
+                            de massa magra.
+                        </span>
+                    </fieldset>
+
+                    <div class="grid grid--2" style="gap:1rem">
+                        <div class="field">
+                            <label for="tdee-idade">Idade</label>
+                            <input type="number" id="tdee-idade" min="10" max="100" placeholder="17" inputmode="numeric" required>
+                        </div>
+                        <div class="field">
+                            <label for="tdee-peso">Peso (kg)</label>
+                            <input type="number" id="tdee-peso" min="25" max="300" step="0.1" placeholder="70" inputmode="decimal" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="tdee-altura">Altura</label>
+                        <input type="number" id="tdee-altura" min="1" max="250" step="0.01" placeholder="175" inputmode="decimal" required>
+                        <span class="field__hint">Em centímetros (175) ou metros (1,75).</span>
+                    </div>
+
+                    <div class="field">
+                        <label for="tdee-atividade">Nível de actividade</label>
+                        <select id="tdee-atividade">
+                            <option value="1.2">Sedentário — sem treino</option>
+                            <option value="1.375">Leve — treino 1 a 3 vezes por semana</option>
+                            <option value="1.55" selected>Moderado — treino 3 a 5 vezes por semana</option>
+                            <option value="1.725">Intenso — treino 6 a 7 vezes por semana</option>
+                            <option value="1.9">Muito intenso — atleta ou trabalho físico pesado</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="tdee-objetivo">Objetivo</label>
+                        <select id="tdee-objetivo">
+                            <option value="cut">Perder gordura</option>
+                            <option value="manter" selected>Manter o peso</option>
+                            <option value="bulk">Ganhar massa muscular</option>
+                        </select>
+                    </div>
+
+                    <div class="btn-row">
+                        <button class="btn btn--primary" type="submit">
+                            <i class="bi bi-calculator" aria-hidden="true"></i> Calcular
+                        </button>
+                        <button class="btn btn--ghost" type="reset">Limpar</button>
+                    </div>
+                </form>
+
+                <div class="calc__output" id="out-tdee" role="region" aria-live="polite" aria-label="Resultado das calorias e macronutrientes">
+                    <p class="calc__placeholder">Preenche os campos e carrega em <strong>Calcular</strong>.</p>
+                </div>
+            </div>
+
+            <div class="grid grid--2 mt-6">
+                <div class="card"><div class="card__body">
+                    <h3 class="card__title">Como funciona o cálculo</h3>
+                    <p class="card__text mb-0">
+                        Usamos a fórmula de <strong>Mifflin-St Jeor</strong>, que estima o
+                        metabolismo basal — a energia que gastarias em repouso absoluto. Esse
+                        valor é multiplicado por um factor de actividade para chegar ao gasto
+                        total diário, e depois ajustado ao objetivo: menos 20 % para perder
+                        gordura, mais 12 % para ganhar massa.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <h3 class="card__title">É uma estimativa, não uma medição</h3>
+                    <p class="card__text mb-0">
+                        O gasto real varia com a genética, a composição corporal e o quanto te
+                        mexes fora do treino. Trata o número como ponto de partida:
+                        <strong>pesa-te à mesma hora durante duas a três semanas</strong> e
+                        ajusta em 100 a 200 kcal conforme a balança responder.
+                    </p>
+                </div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================= 1RM -->
+    <section class="section" id="forca">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Calculadora 3</span>
+                <h2>Força máxima estimada (1RM)</h2>
+                <p class="lead">
+                    A partir de uma série que fizeste, estima o peso máximo que conseguirias
+                    levantar uma única vez — e mostra as cargas correspondentes a cada faixa
+                    de repetições.
+                </p>
+            </div>
+
+            <div class="calc">
+                <form class="calc__form" id="form-1rm" novalidate>
+                    <div class="field">
+                        <label for="rm-peso">Carga usada (kg)</label>
+                        <input type="number" id="rm-peso" min="1" max="600" step="0.5" placeholder="60" inputmode="decimal" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="rm-reps">Repetições feitas</label>
+                        <input type="number" id="rm-reps" min="1" max="15" placeholder="8" inputmode="numeric" required>
+                        <span class="field__hint">
+                            Entre 1 e 15. A estimativa é mais fiável com séries levadas perto
+                            da falha.
+                        </span>
+                    </div>
+
+                    <div class="btn-row">
+                        <button class="btn btn--primary" type="submit">
+                            <i class="bi bi-calculator" aria-hidden="true"></i> Calcular
+                        </button>
+                        <button class="btn btn--ghost" type="reset">Limpar</button>
+                    </div>
+                </form>
+
+                <div class="calc__output" id="out-1rm" role="region" aria-live="polite" aria-label="Resultado da força máxima">
+                    <p class="calc__placeholder">Preenche os campos e carrega em <strong>Calcular</strong>.</p>
+                </div>
+            </div>
+
+            <div class="callout callout--warn">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-exclamation-triangle-fill"></i></span>
+                <div class="callout__body">
+                    <h4>Não vás testar a tua máxima real</h4>
+                    <p class="mb-0">
+                        Esta calculadora existe precisamente para evitares isso. Tentar uma
+                        repetição máxima sem experiência, sem aquecimento progressivo e sem
+                        alguém a ajudar é uma das formas mais comuns de dar cabo de um ombro
+                        ou de uma lombar. Usa a estimativa.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ Água -->
+    <section class="section section--alt" id="agua">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Calculadora 4</span>
+                <h2>Necessidades de água</h2>
+                <p class="lead">
+                    Estima quanta água deves beber por dia, tendo em conta o teu peso, o
+                    tempo que treinas e o clima.
+                </p>
+            </div>
+
+            <div class="calc">
+                <form class="calc__form" id="form-agua" novalidate>
+                    <div class="field">
+                        <label for="agua-peso">Peso (kg)</label>
+                        <input type="number" id="agua-peso" min="25" max="300" step="0.1" placeholder="70" inputmode="decimal" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="agua-treino">Minutos de treino por dia</label>
+                        <input type="number" id="agua-treino" min="0" max="480" placeholder="60" inputmode="numeric">
+                        <span class="field__hint">Deixa em branco ou a zero nos dias de descanso.</span>
+                    </div>
+
+                    <div class="field">
+                        <label for="agua-clima">Clima</label>
+                        <select id="agua-clima">
+                            <option value="normal" selected>Temperado</option>
+                            <option value="quente">Quente ou muito húmido</option>
+                        </select>
+                    </div>
+
+                    <div class="btn-row">
+                        <button class="btn btn--primary" type="submit">
+                            <i class="bi bi-calculator" aria-hidden="true"></i> Calcular
+                        </button>
+                        <button class="btn btn--ghost" type="reset">Limpar</button>
+                    </div>
+                </form>
+
+                <div class="calc__output" id="out-agua" role="region" aria-live="polite" aria-label="Resultado das necessidades de água">
+                    <p class="calc__placeholder">Preenche os campos e carrega em <strong>Calcular</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== Aviso -->
+    <section class="section--tight">
+        <div class="container">
+            <div class="callout callout--warn">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-heart-pulse-fill"></i></span>
+                <div class="callout__body">
+                    <h4>Estimativas estatísticas, não avaliação clínica</h4>
+                    <p class="mb-0">
+                        Todas as fórmulas usadas nesta página foram desenvolvidas a partir de
+                        médias populacionais e podem afastar-se bastante do teu caso concreto.
+                        Não servem para diagnosticar nada. Se tens alguma condição de saúde,
+                        se estás grávida, se ainda estás em crescimento ou se pretendes fazer
+                        alterações significativas à tua alimentação, fala com o teu médico ou
+                        com um nutricionista.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__main">
+            <div>
+                <a class="logo" href="./index.html">
+                    <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor" width="17" height="17" aria-hidden="true"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span>
+                    <span>Up<span class="logo__up">Grade</span></span>
+                </a>
+                <p>
+                    Projeto de Aptidão Profissional em Informática, desenvolvido na Escola
+                    Básica e Secundária de Caminha. Sem fins comerciais.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/upgradegym1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                    <a href="https://github.com/Tiago22-afk/UPGrade" target="_blank" rel="noopener noreferrer" aria-label="Repositório no GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Conteúdos</h3>
+                <ul>
+                    <li><a href="./treinos.html">Treinos</a></li>
+                    <li><a href="./nutricao.html">Nutrição</a></li>
+                    <li><a href="./suplementos.html">Suplementos</a></li>
+                    <li><a href="./calculadoras.html">Calculadoras</a></li>
+                    <li><a href="./dicas.html">Dicas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>O projeto</h3>
+                <ul>
+                    <li><a href="./sobre.html">Sobre nós</a></li>
+                    <li><a href="./estatisticas.html">O nosso estudo</a></li>
+                    <li><a href="./faqs.html">Perguntas frequentes</a></li>
+                    <li><a href="./contactos.html">Onde estamos</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contactos</h3>
+                <ul>
+                    <li><a href="mailto:secretaria@aecm.edu.pt">secretaria@aecm.edu.pt</a></li>
+                    <li><a href="tel:+351258719250">+351 258 719 250</a></li>
+                    <li><a href="https://www.aecm.edu.pt/" target="_blank" rel="noopener noreferrer">aecm.edu.pt</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__bottom">
+            <p>&copy; <span data-year>2026</span> UpGrade. Projeto escolar sem fins comerciais.</p>
+            <p>Escola Básica e Secundária de Caminha</p>
+        </div>
+    </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/></svg>
+</button>
+
+</body>
+</html>

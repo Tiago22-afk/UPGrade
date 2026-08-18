@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Treinos — biblioteca de exercícios e planos | UpGrade</title>
+    <meta name="description" content="36 exercícios com nota técnica, filtráveis por grupo muscular, material e nível. Mais três planos de treino completos para 2, 4 ou 6 dias por semana.">
+    <meta name="theme-color" content="#ff4d2d">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Treinos — biblioteca de exercícios e planos | UpGrade">
+    <meta property="og:description" content="Exercícios explicados e planos de treino prontos a seguir.">
+    <meta property="og:locale" content="pt_PT">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon_io-3/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon_io-3/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon_io-3/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <script>(function(){try{var t=localStorage.getItem("upgrade:tema");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/dados-exercicios.js" defer></script>
+    <script src="./assets/js/treinos.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="logo" href="./index.html">
+            <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor" width="17" height="17" aria-hidden="true"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span>
+            <span>Up<span class="logo__up">Grade</span></span>
+        </a>
+        <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./treinos.html">Treinos</a></li>
+                <li><a href="./nutricao.html">Nutrição</a></li>
+                <li><a href="./suplementos.html">Suplementos</a></li>
+                <li><a href="./calculadoras.html">Calculadoras</a></li>
+                <li><a href="./dicas.html">Dicas</a></li>
+                <li><a href="./estatisticas.html">Estudo</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Mudar para tema escuro">
+                    <svg class="bi-sun-fill" viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>
+                    <svg class="bi-moon-stars-fill" viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/></svg>
+                </button>
+            </div>
+        </nav>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="20" height="20" aria-hidden="true"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg>
+        </button>
+    </div>
+</header>
+
+<main id="conteudo">
+
+    <div class="page-header">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="./index.html">Início</a></li>
+                <li>Treinos</li>
+            </ol>
+            <span class="eyebrow">Biblioteca e planos</span>
+            <h1>Treinos</h1>
+            <p class="lead">
+                Todos os exercícios têm uma nota técnica com o erro mais comum ou a chave
+                da execução — porque a diferença entre um exercício que funciona e uma
+                lesão costuma estar num detalhe.
+            </p>
+        </div>
+    </div>
+
+    <!-- ================================================= Princípios de treino -->
+    <section class="section">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Antes de escolheres exercícios</span>
+                <h2>Como se monta um treino que resulta</h2>
+            </div>
+
+            <div class="grid grid--2">
+                <div class="card"><div class="card__body">
+                    <h3 class="card__title">Volume</h3>
+                    <p class="card__text mb-0">
+                        A revisão de Schoenfeld e colegas mostrou uma relação clara entre
+                        volume semanal e crescimento muscular. Na prática, <strong>10 a 20
+                        séries por grupo muscular por semana</strong> é o intervalo onde a
+                        maioria das pessoas responde bem sem acumular fadiga a mais.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <h3 class="card__title">Intensidade e proximidade da falha</h3>
+                    <p class="card__text mb-0">
+                        Trabalhar entre 6 e 15 repetições, parando 1 a 3 repetições antes da
+                        falha, dá quase todo o estímulo com muito menos desgaste do que ir
+                        sempre ao limite. Levar tudo à falha custa recuperação e raramente
+                        compensa.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <h3 class="card__title">Descanso entre séries</h3>
+                    <p class="card__text mb-0">
+                        Exercícios compostos pesados pedem 2 a 3 minutos; exercícios isolados
+                        ficam bem com 60 a 90 segundos. Descansar pouco não torna o treino
+                        mais eficaz — só reduz a carga que consegues levantar na série
+                        seguinte.
+                    </p>
+                </div></div>
+
+                <div class="card"><div class="card__body">
+                    <h3 class="card__title">Frequência</h3>
+                    <p class="card__text mb-0">
+                        Treinar cada grupo muscular <strong>duas vezes por semana</strong>
+                        costuma render mais do que uma só sessão longa, porque distribui o
+                        volume e permite melhor qualidade em cada série.
+                    </p>
+                </div></div>
+            </div>
+
+            <div class="callout">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-info-circle-fill"></i></span>
+                <div class="callout__body">
+                    <h4>Aquecimento não é opcional</h4>
+                    <p class="mb-0">
+                        Cinco a dez minutos de actividade leve seguidos de duas ou três séries
+                        de aproximação com carga progressiva no primeiro exercício. Aumenta a
+                        temperatura muscular, melhora o desempenho na primeira série a sério e
+                        reduz o risco de lesão.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================= Planos prontos -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Planos</span>
+                <h2>Três planos, consoante os dias que tens</h2>
+                <p class="lead">
+                    Escolhe pelo número de dias que consegues cumprir <em>todas</em> as
+                    semanas, não pelo número de dias que gostavas de ter.
+                </p>
+            </div>
+
+            <h3 id="plano-2">Plano A — Corpo inteiro, 2 a 3 dias por semana</h3>
+            <p class="prose">
+                O melhor ponto de partida para quem começa. Cada sessão trabalha o corpo
+                todo, com um dia de descanso entre treinos. Se falhares um dia, não perdeste
+                nenhum grupo muscular.
+            </p>
+            <div class="table-wrap">
+                <table>
+                    <caption>Sessão A e sessão B, alternadas. 2 a 3 séries por exercício.</caption>
+                    <thead>
+                        <tr><th scope="col">Sessão A</th><th scope="col">Séries × reps</th><th scope="col">Sessão B</th><th scope="col">Séries × reps</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Agachamento ou prensa</td><td>3 × 8–12</td><td>Peso morto ou flexora</td><td>3 × 8–12</td></tr>
+                        <tr><td>Supino reto</td><td>3 × 8–12</td><td>Supino inclinado com halteres</td><td>3 × 8–12</td></tr>
+                        <tr><td>Puxada aberta</td><td>3 × 8–12</td><td>Remada unilateral</td><td>3 × 8–12</td></tr>
+                        <tr><td>Desenvolvimento com halteres</td><td>2 × 10–15</td><td>Elevação lateral</td><td>3 × 12–15</td></tr>
+                        <tr><td>Rosca com barra</td><td>2 × 10–15</td><td>Tríceps na corda</td><td>2 × 10–15</td></tr>
+                        <tr><td>Prancha</td><td>3 × 30–45 s</td><td>Elevação de pernas</td><td>3 × 10–15</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 id="plano-4" class="mt-6">Plano B — Superior e inferior, 4 dias por semana</h3>
+            <p class="prose">
+                Dois dias de tronco e dois dias de pernas. Cada grupo é treinado duas vezes
+                por semana, que é a frequência que a investigação tende a favorecer.
+            </p>
+            <div class="table-wrap">
+                <table>
+                    <caption>Segunda e quinta: superior. Terça e sexta: inferior.</caption>
+                    <thead>
+                        <tr><th scope="col">Superior</th><th scope="col">Séries × reps</th><th scope="col">Inferior</th><th scope="col">Séries × reps</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Supino reto com barra</td><td>4 × 6–10</td><td>Agachamento</td><td>4 × 6–10</td></tr>
+                        <tr><td>Remada curvada</td><td>4 × 6–10</td><td>Peso morto romeno</td><td>3 × 8–12</td></tr>
+                        <tr><td>Desenvolvimento com halteres</td><td>3 × 8–12</td><td>Prensa de pernas</td><td>3 × 10–15</td></tr>
+                        <tr><td>Puxada aberta</td><td>3 × 8–12</td><td>Flexora deitado</td><td>3 × 10–15</td></tr>
+                        <tr><td>Elevação lateral</td><td>3 × 12–15</td><td>Elevação de gémeos</td><td>4 × 12–20</td></tr>
+                        <tr><td>Rosca martelo + tríceps corda</td><td>3 × 10–15</td><td>Prancha lateral</td><td>3 × 30 s/lado</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 id="plano-6" class="mt-6">Plano C — Empurrar, puxar, pernas (6 dias)</h3>
+            <p class="prose">
+                Para quem já treina há pelo menos um ano e recupera bem. Repete o ciclo
+                duas vezes por semana. Exige alimentação e sono à altura — se algum dos dois
+                falhar, o plano de 4 dias dá melhores resultados.
+            </p>
+            <div class="table-wrap">
+                <table>
+                    <caption>Ciclo de três dias, repetido duas vezes por semana, com um dia de descanso.</caption>
+                    <thead>
+                        <tr><th scope="col">Dia</th><th scope="col">Foco</th><th scope="col">Exercícios principais</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Empurrar</strong></td><td>Peito, ombros, tríceps</td><td>Supino reto, supino inclinado, desenvolvimento, elevação lateral, tríceps corda, flexão diamante</td></tr>
+                        <tr><td><strong>Puxar</strong></td><td>Costas, bíceps</td><td>Peso morto, elevações, remada curvada, voador dorsal, face pull, rosca alternada</td></tr>
+                        <tr><td><strong>Pernas</strong></td><td>Membros inferiores e core</td><td>Agachamento, agachamento búlgaro, flexora, extensora, gémeos, elevação de pernas</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================ Biblioteca filtrável -->
+    <section class="section">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Biblioteca</span>
+                <h2>Todos os exercícios</h2>
+                <p class="lead">
+                    Filtra pelo que tens disponível. O botão de reprodução abre uma
+                    demonstração em vídeo em separador novo.
+                </p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-bar__search">
+                    <label class="visually-hidden" for="pesquisa-exercicio">Pesquisar exercício</label>
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                    <input type="search" id="pesquisa-exercicio" placeholder="Pesquisar exercício…" autocomplete="off">
+                </div>
+
+                <div>
+                    <label class="visually-hidden" for="filtro-material">Material disponível</label>
+                    <select id="filtro-material">
+                        <option value="todos">Todo o material</option>
+                        <option value="barra">Barra</option>
+                        <option value="halteres">Halteres</option>
+                        <option value="maquina">Máquina</option>
+                        <option value="cabo">Polia</option>
+                        <option value="corpo">Peso do corpo</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="visually-hidden" for="filtro-nivel">Nível</label>
+                    <select id="filtro-nivel">
+                        <option value="todos">Todos os níveis</option>
+                        <option value="iniciante">Iniciante</option>
+                        <option value="intermedio">Intermédio</option>
+                        <option value="avancado">Avançado</option>
+                    </select>
+                </div>
+
+                <button class="btn btn--ghost btn--sm" type="button" id="limpar-filtros">
+                    <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Repor
+                </button>
+            </div>
+
+            <div class="chip-row" role="group" aria-label="Filtrar por grupo muscular" style="margin-bottom:1.5rem">
+                <button class="chip" type="button" data-grupo="todos" aria-pressed="true">Todos</button>
+                <button class="chip" type="button" data-grupo="peito" aria-pressed="false">Peito</button>
+                <button class="chip" type="button" data-grupo="costas" aria-pressed="false">Costas</button>
+                <button class="chip" type="button" data-grupo="ombros" aria-pressed="false">Ombros</button>
+                <button class="chip" type="button" data-grupo="biceps" aria-pressed="false">Bíceps</button>
+                <button class="chip" type="button" data-grupo="triceps" aria-pressed="false">Tríceps</button>
+                <button class="chip" type="button" data-grupo="pernas" aria-pressed="false">Pernas</button>
+                <button class="chip" type="button" data-grupo="core" aria-pressed="false">Core</button>
+            </div>
+
+            <p class="text-muted" id="contador-exercicios" role="status" aria-live="polite">A carregar exercícios…</p>
+
+            <div id="lista-exercicios">
+                <noscript>
+                    <div class="callout callout--warn">
+                        <span class="callout__icon" aria-hidden="true"><i class="bi bi-exclamation-triangle-fill"></i></span>
+                        <div class="callout__body">
+                            <p class="mb-0">
+                                A biblioteca de exercícios precisa de JavaScript para funcionar.
+                                Ativa-o no teu navegador para veres a lista completa com filtros.
+                            </p>
+                        </div>
+                    </div>
+                </noscript>
+            </div>
+        </div>
+    </section>
+
+    <section class="section--tight">
+        <div class="container">
+            <div class="callout callout--warn">
+                <span class="callout__icon" aria-hidden="true"><i class="bi bi-exclamation-triangle-fill"></i></span>
+                <div class="callout__body">
+                    <h4>Dor não é sinal de bom treino</h4>
+                    <p class="mb-0">
+                        Ardor muscular durante o esforço é normal. Dor aguda, dor numa
+                        articulação ou dor que persiste dias depois não é. Para o exercício,
+                        e se não passar procura um médico ou fisioterapeuta. Nenhum plano
+                        vale uma lesão.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__main">
+            <div>
+                <a class="logo" href="./index.html">
+                    <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor" width="17" height="17" aria-hidden="true"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span>
+                    <span>Up<span class="logo__up">Grade</span></span>
+                </a>
+                <p>
+                    Projeto de Aptidão Profissional em Informática, desenvolvido na Escola
+                    Básica e Secundária de Caminha. Sem fins comerciais.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/upgradegym1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                    <a href="https://github.com/Tiago22-afk/UPGrade" target="_blank" rel="noopener noreferrer" aria-label="Repositório no GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Conteúdos</h3>
+                <ul>
+                    <li><a href="./treinos.html">Treinos</a></li>
+                    <li><a href="./nutricao.html">Nutrição</a></li>
+                    <li><a href="./suplementos.html">Suplementos</a></li>
+                    <li><a href="./calculadoras.html">Calculadoras</a></li>
+                    <li><a href="./dicas.html">Dicas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>O projeto</h3>
+                <ul>
+                    <li><a href="./sobre.html">Sobre nós</a></li>
+                    <li><a href="./estatisticas.html">O nosso estudo</a></li>
+                    <li><a href="./faqs.html">Perguntas frequentes</a></li>
+                    <li><a href="./contactos.html">Onde estamos</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contactos</h3>
+                <ul>
+                    <li><a href="mailto:secretaria@aecm.edu.pt">secretaria@aecm.edu.pt</a></li>
+                    <li><a href="tel:+351258719250">+351 258 719 250</a></li>
+                    <li><a href="https://www.aecm.edu.pt/" target="_blank" rel="noopener noreferrer">aecm.edu.pt</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__bottom">
+            <p>&copy; <span data-year>2026</span> UpGrade. Projeto escolar sem fins comerciais.</p>
+            <p>Escola Básica e Secundária de Caminha</p>
+        </div>
+    </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 16 16" fill="currentColor" width="18" height="18" aria-hidden="true"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/></svg>
+</button>
+
+</body>
+</html>
